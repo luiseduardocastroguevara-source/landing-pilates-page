@@ -610,6 +610,8 @@ a{
 
   .hero{
     text-align:center;
+    padding-top:110px;
+    gap:30px;
   }
 
   .hero-buttons{
@@ -623,15 +625,63 @@ a{
   }
 
   .hero-content h1{
-    font-size:2.5rem;
+    font-size:2.2rem;
+    line-height:1.2;
   }
 
   .hero-image img{
-    height:500px;
+    height:380px;
+    border-radius:25px;
   }
 
   section{
-    padding:90px 7%;
+    padding:70px 6%;
+  }
+
+  .about{
+    flex-direction:column;
+    gap:30px;
+    text-align:left;
+  }
+
+  .about-image{
+    order:2;
+    width:100%;
+  }
+
+  .about-content{
+    order:1;
+    width:100%;
+  }
+
+  .about-image img{
+    height:320px;
+    border-radius:20px;
+    width:100%;
+  }
+
+  .about-content h2{
+    font-size:2rem;
+    margin:12px 0;
+  }
+
+  .about-content .btn{
+    display:block;
+    text-align:center;
+    width:100%;
+  }
+
+  .benefit-card{
+    padding:28px 22px;
+  }
+
+  .plans-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .featured{
+    transform:scale(1);
   }
 
   .gallery-grid{
@@ -639,7 +689,7 @@ a{
   }
 
   .gallery-item.tall img{
-    height:350px;
+    height:300px;
   }
 
   .gallery-item:not(.tall) img{
@@ -647,17 +697,56 @@ a{
   }
 
   .gallery-item:nth-child(15) img{
-    height:350px;
+    height:300px;
+  }
+
+  .coach-grid{
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+
+  .coach-card img{
+    height:280px;
   }
 
   .contact-container{
     grid-template-columns:1fr;
-    text-align:center;
-    padding:40px 25px;
+    padding:35px 22px;
+    gap:28px;
+    text-align:left;
   }
 
   .contact-info p{
+    text-align:left;
+  }
+
+  .input-group label{
+    text-align:left;
+  }
+
+  .wsp-form input,
+  .wsp-form select{
+    width:100%;
+    font-size:0.95rem;
+  }
+
+  .btn-wsp{
+    width:100%;
+    font-size:1rem;
+    padding:16px 20px;
     text-align:center;
+  }
+
+  .wsp-note{
+    font-size:0.82rem;
+  }
+
+  .footer{
+    padding:40px 6%;
+  }
+
+  .footer-logo{
+    font-size:2.5rem;
   }
 
 }

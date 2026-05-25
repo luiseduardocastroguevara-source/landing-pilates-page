@@ -94,7 +94,7 @@ function actualizarWsp(){
   const nombre = wspNombre.value.trim() || "[Tu nombre]";
   const plan = wspPlan.value || "información general";
   const mensaje = `Hola, soy ${nombre} y quiero inscribirme en Pilates Trujillo. Me interesa: ${plan}`;
-  const url = `https://wa.me/51999999999?text=${encodeURIComponent(mensaje)}`;
+  const url = `https://wa.me/51963499142?text=${encodeURIComponent(mensaje)}`;
   wspBtn.href = url;
 }
 
